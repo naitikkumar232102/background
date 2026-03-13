@@ -1,0 +1,41 @@
+@font-face {
+    font-family: Raju;
+    src: url(./Melted\ Monster.ttf);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html,
+body {
+ height: 100%;
+width: 100%;
+}
+#main{
+    height: 100%;
+    width: 100%;
+    background-color: black;
+   background-image:url(./meditation.avif);
+   background-repeat: no-repeat;
+   background-position: center;
+   background-size: cover;
+}
+h3{
+    color: darkblue;
+    font-size: 60px;
+    text-align: center;
+    padding: 100px;
+    font-family: Raju;
+}
+button{
+    font-size: 30px;
+   color: darkgreen;
+   margin-left: 500px;
+   font-family: Raju;
+   border: none;
+   padding: 5px;
+   border-radius: 10px;
+   background-color: darkmagenta;
+}
